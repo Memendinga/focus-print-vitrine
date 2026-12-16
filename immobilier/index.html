@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Focus Service, agence immobilière à Brazzaville : biens à vendre et à louer, gestion locative, diagnostic avant achat, travaux pour la diaspora. Propriétaires : promotion de votre bien offerte jusqu'au 31 janvier 2027.">
+<meta property="og:title" content="Focus Service – Immobilier à Brazzaville">
+<meta property="og:description" content="Biens à vendre et à louer, gestion locative, travaux pour la diaspora. Propriétaires : promotion de votre bien offerte jusqu'au 31 janvier 2027.">
+<meta property="og:image" content="https://focus-service-print.vercel.app/immobilier/img/photo-01.jpg">
+<title>Focus Service – Immobilier à Brazzaville</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--ink:#16232E;--green:#2F7AA6;--gold:#16232E;--card:#FFFFFF;--line:#D9E5EC;--muted:#53646F;--btn:#2F7AA6;--btn-ink:#FFFFFF;--link:#1F6490;--tint:#E8F2F8;--promo-bg:#FFF4DC;--promo-line:#D69A2D;--promo-ink:#8A5A00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E171D;--ink:#EAF1F6;--green:#2F7AA6;--gold:#EAF1F6;--card:#16222A;--line:#2A3B46;--muted:#9FB2BF;--btn:#6FB1D8;--btn-ink:#0B1620;--link:#8CC6E8;--tint:#14212A;--promo-bg:#2A2111;--promo-line:#D69A2D;--promo-ink:#F2C26B}}
+:root[data-theme="dark"]{--bg:#0E171D;--ink:#EAF1F6;--green:#2F7AA6;--gold:#EAF1F6;--card:#16222A;--line:#2A3B46;--muted:#9FB2BF;--btn:#6FB1D8;--btn-ink:#0B1620;--link:#8CC6E8;--tint:#14212A;--promo-bg:#2A2111;--promo-line:#D69A2D;--promo-ink:#F2C26B}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.hero{background:var(--tint);color:var(--ink);padding:48px 0 44px}
+.hero h1{font-size:clamp(34px,8vw,60px);font-weight:800;max-width:14ch}
+.hero p{max-width:46ch;margin:18px 0 28px;color:var(--muted)}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);font-weight:600;text-decoration:none;padding:14px 22px;border-radius:10px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section{padding:48px 0}
+h2{font-size:clamp(26px,5vw,36px);font-weight:700;margin-bottom:22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.bien{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.photo-img{display:block;width:100%;height:auto}
+.photo{height:130px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-size:14px;background:linear-gradient(135deg,#2C6B52,#12372A)}
+.photo.b{background:linear-gradient(135deg,#8A6A28,#4B3912)}
+.photo.c{background:linear-gradient(135deg,#3D5A6B,#1A2E3A)}
+.bien div.t{padding:14px 16px 18px}
+.bien h3{font-size:20px}
+.bien p{margin:6px 0 10px;color:var(--muted);font-size:15px}
+.bien a{color:var(--link);font-weight:600}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin-right:6px;color:var(--muted)}
+.why{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.why div{border-left:3px solid var(--green);padding-left:14px}
+.why strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:18px}
+.why span{color:var(--muted);font-size:15px}
+ol{padding-left:22px;margin:0}
+ol li{margin-bottom:10px}
+footer{background:var(--tint);color:var(--ink);padding:40px 0;text-align:left}
+footer h2{margin-bottom:10px}
+footer p{margin:0 0 22px;color:var(--muted)}
+
+.hero .btn2{display:inline-block;margin-left:10px;color:#F4F6F1;text-decoration:underline;font-weight:600;padding:14px 4px}
+.lead{margin:-10px 0 20px;color:var(--muted);max-width:52ch}
+.choice{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.choice button{font:600 16px "Source Sans 3",sans-serif;padding:12px 18px;border-radius:10px;border:2px solid var(--green);background:transparent;color:var(--ink);cursor:pointer}
+.choice button[aria-pressed="true"]{background:var(--green);color:#fff}
+.choice button:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.q{display:block;margin-bottom:14px}
+.q span{display:block;font-weight:600;margin-bottom:4px}
+select{width:100%;max-width:420px;font:400 16px "Source Sans 3",sans-serif;padding:11px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.res{margin-top:20px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;padding:16px 18px}
+.res h3{font-size:20px;margin-bottom:8px}
+.res ul{margin:0 0 14px;padding-left:20px}
+.res .note{color:var(--muted);font-size:15px;margin:0 0 14px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:30px}
+.acts a{display:block;padding:13px 14px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;background:var(--card)}
+.acts a:hover{border-color:var(--green)}
+.acts a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.acts small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+#diagnostic .wrap{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:14px;padding:26px 20px}
+.logo{display:block;height:104px;width:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;margin-bottom:24px}
+.gal .main{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--line)}
+.thumbs{display:flex;gap:6px;overflow-x:auto;padding:8px 8px 0}
+.th{flex:none;padding:0;border:2px solid transparent;border-radius:8px;background:none;cursor:pointer;line-height:0}
+.th img{width:62px;height:46px;object-fit:cover;border-radius:6px}
+.th[aria-current="true"]{border-color:var(--green)}
+.th:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.com{margin:6px 0 10px;padding-left:18px;color:var(--muted);font-size:15px}
+.promo{display:block;margin:0 0 22px;padding:12px 16px;border-radius:12px;background:var(--promo-bg);border:1px solid var(--promo-line);color:var(--ink);text-decoration:none;font-weight:600;line-height:1.4}
+.promo span{color:var(--promo-ink)}
+.promo:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#flt{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 -20px 18px;padding:10px 20px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+#flt::-webkit-scrollbar{display:none}
+#flt button{flex:none;padding:10px 16px;font-size:15px}
+.bien{position:relative}
+.ref{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.wa{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#1E9E50;color:#fff!important;text-decoration:none;font-weight:600;padding:11px 16px;border-radius:10px;font-size:16px}
+.wa svg{width:20px;height:20px;flex:none}
+.wa:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.statut{position:absolute;top:12px;left:12px;z-index:2;background:#B3261E;color:#fff;font-weight:700;font-size:14px;letter-spacing:.03em;padding:5px 14px;border-radius:99px;text-transform:uppercase}
+.bien.conclu img{filter:grayscale(.55)}
+.bien.conclu .wa{display:none}
+.offre{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--promo-line);border-radius:14px;padding:26px 20px}
+.offre h3,.dias h3{font-size:20px;margin:26px 0 12px}
+.pill{display:inline-block;background:var(--promo-bg);color:var(--promo-ink);border:1px solid var(--promo-line);font-weight:700;font-size:14px;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.cadeau{display:block;background:var(--promo-bg);border-left:4px solid var(--promo-line);border-radius:10px;padding:14px 16px;margin:4px 0 6px}
+.cadeau strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:19px;margin-bottom:4px}
+.cadeau span{color:var(--muted);font-size:16px}
+.note-dias{margin:22px 0 0;padding:14px 16px;border-radius:10px;background:var(--tint)}
+.dias{background:var(--tint);border-radius:14px;padding:26px 20px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<img class="logo" alt="Focus Service, agence immobilière" src="/immobilier/img/photo-01.jpg">
+<a class="promo" href="#proprietaires">🎁 Propriétaires : la promotion de votre bien est <span>offerte jusqu’au 31 janvier 2027</span>. En savoir plus →</a>
+<h1>Votre terrain ou votre maison au Congo, en toute confiance.</h1>
+<p>Nous vendons et louons des biens à Brazzaville et dans les environs. Chaque titre foncier est vérifié avant toute visite.</p>
+<a class="btn" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20cherche%20un%20bien%20immobilier.">Écrire sur WhatsApp</a>
+<nav class="acts" aria-label="Que souhaitez-vous faire ?">
+<a href="#offres" data-act="vente">Acheter un bien<small>Voir les biens à vendre</small></a>
+<a href="#offres" data-act="location">Louer un bien<small>Voir les biens à louer</small></a>
+<a href="#proprietaires">Vendre ou louer mon bien<small>Promotion offerte jusqu’au 31 janvier</small></a>
+<a href="#gestion">Gestion locative<small>Confier mon bien</small></a>
+<a href="#diaspora">Vous vivez à l’étranger ?<small>Finitions, rénovation, remise en état</small></a>
+<a href="#diagnostic">Faire mon diagnostic<small>Acheter, construire, vendre</small></a>
+</nav>
+</div></header>
+
+<section id="offres"><div class="wrap">
+<h2>Biens disponibles</h2>
+<div class="choice" id="flt" role="group" aria-label="Filtrer les biens"><button type="button" data-f="all" aria-pressed="true">Tous</button><button type="button" data-f="vente" aria-pressed="false">À vendre</button><button type="button" data-f="location" aria-pressed="false">À louer</button><button type="button" data-f="meuble" aria-pressed="false">Meublés</button><button type="button" data-f="terrain" aria-pressed="false">Terrains</button><button type="button" data-f="conclu" aria-pressed="false">Déjà loués ou vendus</button></div>
+<div class="grid" id="biens">
+<article class="bien" data-t="vente" data-k="terrain"><img class="photo-img" alt="Parcelle à Kintele avec bassins et grands arbres" src="/immobilier/img/photo-02.jpg"><div class="t"><h3>Parcelle 500 m²</h3><p>Kintele</p><span class="tag">À vendre</span><span class="tag">Disponible</span><p style="margin-top:10px"><strong style="color:var(--ink)">45 000 000 FCFA</strong><span class="ref">Réf. FS-01</span><a class="wa" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20souhaite%20visiter%20la%20parcelle%20de%20Kintele%20(500%20m%C2%B2)%2C%20r%C3%A9f.%20FS-01."><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Demander une visite</a></p></div></article>
+<article class="bien" data-t="location" data-k="meuble"><img class="photo-img" alt="Salon meublé de l'appartement près de l'aéroport Maya-Maya" src="/immobilier/img/photo-03.jpg"><div class="t"><h3>Appartement meublé, 1 chambre salon</h3><p>À 10 minutes de l'aéroport Maya-Maya, toutes commodités</p><span class="tag">À louer</span><span class="tag">Meublé</span><span class="tag">Disponible</span><p style="margin-top:10px"><strong style="color:var(--ink)">30 000 FCFA / jour</strong><span class="ref">Réf. FS-02</span><a class="wa" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20souhaite%20visiter%20l%27appartement%20meubl%C3%A9%20pr%C3%A8s%20de%20l%27a%C3%A9roport%20Maya-Maya%2C%20r%C3%A9f.%20FS-02."><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Demander une visite</a></p></div></article>
+<article class="bien" data-t="location" data-k="meuble"><div class="gal"><img class="main" alt="Appartement meublé, centre-ville de Brazzaville"><div class="thumbs"><button type="button" class="th" aria-label="Salon avec canapés bleus"><img alt="Salon avec canapés bleus" src="/immobilier/img/photo-04.jpg"></button><button type="button" class="th" aria-label="Chambre avec lit double"><img alt="Chambre avec lit double" src="/immobilier/img/photo-05.jpg"></button><button type="button" class="th" aria-label="Salon et salle à manger"><img alt="Salon et salle à manger" src="/immobilier/img/photo-06.jpg"></button><button type="button" class="th" aria-label="Cuisine équipée"><img alt="Cuisine équipée" src="/immobilier/img/photo-07.jpg"></button><button type="button" class="th" aria-label="Salle de douche"><img alt="Salle de douche" src="/immobilier/img/photo-08.jpg"></button><button type="button" class="th" aria-label="Salon, vue de côté"><img alt="Salon, vue de côté" src="/immobilier/img/photo-09.jpg"></button><button type="button" class="th" aria-label="Détail du canapé du salon"><img alt="Détail du canapé du salon" src="/immobilier/img/photo-10.jpg"></button></div></div><div class="t"><h3>Appartement meublé, 2 chambres</h3><p>Centre-ville de Brazzaville, à 50 m de l'avenue Nelson Mandela</p><ul class="com"><li>2 chambres, salon et table à manger</li><li>Cuisine équipée</li><li>Groupe électrogène</li><li>Gardien et femme de ménage</li></ul><span class="tag">À louer</span><span class="tag">Meublé</span><span class="tag">Disponible</span><p style="margin-top:10px"><strong style="color:var(--ink)">65 000 FCFA / jour</strong><span class="ref">Réf. FS-03</span><a class="wa" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20souhaite%20visiter%20l%27appartement%20meubl%C3%A9%202%20chambres%20pr%C3%A8s%20de%20l%27avenue%20Nelson%20Mandela%2C%20r%C3%A9f.%20FS-03."><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Demander une visite</a></p></div></article>
+<!-- Bien déjà loué ou vendu : copier une fiche, ajouter class="bien conclu", puis <span class="statut">Loué</span> ou <span class="statut">Vendu</span> juste après la balise article. -->
+</div>
+<p id="vide" class="note" hidden style="color:var(--muted)">Aucun bien dans cette catégorie pour le moment. <a href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20cherche%20un%20bien." style="color:var(--link);font-weight:600">Dites-nous ce que vous cherchez sur WhatsApp</a>.</p>
+</div></section>
+
+<section id="proprietaires" style="padding-top:0"><div class="wrap"><div class="offre">
+<span class="pill">Offre spéciale jusqu’au 31 janvier 2027</span>
+<h2>Propriétaires : vous avez un bien à vendre ou à louer ?</h2>
+<p class="lead">Confiez-le à Focus Service. Nous le faisons connaître et nous vous trouvons un client rapidement.</p>
+<div class="cadeau"><strong>🎁 La promotion de votre bien est offerte</strong><span>Photos, vidéo et diffusion sur nos réseaux, sans frais, pour tout bien confié avant le 31 janvier 2027.</span></div>
+<h3>Ce que nous faisons pour vous</h3>
+<div class="why">
+<div><strong>Photos et vidéo</strong><span>Nous mettons votre bien en valeur, avec des images prêtes pour les réseaux sociaux.</span></div>
+<div><strong>Diffusion</strong><span>Annonce sur cette page, sur TikTok, Facebook et WhatsApp.</span></div>
+<div><strong>Clients sérieux</strong><span>Nous trions les demandes : vous ne recevez que des clients intéressés.</span></div>
+<div><strong>Visites</strong><span>Nous organisons et accompagnons les visites à votre place.</span></div>
+<div><strong>Jusqu’à la signature</strong><span>Contrat, état des lieux, vérification des documents : nous restons à vos côtés.</span></div>
+</div>
+<h3>Comment ça marche ?</h3>
+<ol>
+<li>Vous nous envoyez sur WhatsApp les informations et quelques photos de votre bien.</li>
+<li>Nous visitons le bien et nous préparons l’annonce.</li>
+<li>Nous faisons la promotion et nous vous présentons les clients intéressés.</li>
+</ol>
+<p class="note-dias"><strong>Vous vivez à l’étranger ?</strong> Nous nous occupons de tout sur place et nous vous tenons informé à chaque étape.</p>
+<p style="margin:22px 0 0"><a class="wa" style="font-size:17px;padding:14px 20px" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20souhaite%20profiter%20de%20l%27offre%20sp%C3%A9ciale%20et%20vous%20confier%20mon%20bien.%0AType%20de%20bien%20%3A%20%0A%C3%80%20vendre%20ou%20%C3%A0%20louer%20%3A%20%0AQuartier%20%3A%20%0APrix%20souhait%C3%A9%20%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Je confie mon bien</a></p>
+</div></div></section>
+
+<section id="recherches" style="padding-top:0"><div class="wrap">
+<h2>Biens recherchés</h2>
+<p class="lead">Nous cherchons ces biens pour nos clients acquéreurs. Vous en avez un à vendre ? Contactez-nous.</p>
+<div class="grid">
+<article class="bien"><div class="t"><span class="tag">Recherche en cours</span><h3 style="margin-top:10px">Immeuble à acheter</h3><p>Nous cherchons un immeuble pour un client acquéreur. Vous êtes propriétaire et souhaitez vendre ?</p><a href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20j%27ai%20un%20immeuble%20%C3%A0%20vendre%20qui%20pourrait%20correspondre%20%C3%A0%20votre%20recherche.">Proposer mon immeuble</a></div></article>
+</div>
+</div></section>
+
+<section id="diagnostic" style="padding-top:0"><div class="wrap">
+<h2>Faites votre diagnostic</h2>
+<p class="lead">Vous voulez acheter, construire ou vendre ? Répondez à quelques questions : nous préparons votre dossier et vous répondons sur WhatsApp.</p>
+<div class="choice" role="group" aria-label="Votre projet"><button type="button" data-p="acheter" aria-pressed="false">Je veux acheter</button><button type="button" data-p="construire" aria-pressed="false">Je veux construire</button><button type="button" data-p="vendre" aria-pressed="false">Je veux vendre</button></div>
+<div id="dq" hidden></div>
+<div id="dr" class="res" hidden aria-live="polite"></div>
+</div></section>
+
+<section id="gestion" style="padding-top:0"><div class="wrap">
+<h2>Propriétaire ? Confiez-nous la gestion locative</h2>
+<p class="lead">Vous avez un bien à louer et vous voulez l'esprit tranquille ? Nous nous occupons de la location à votre place.</p>
+<div class="why">
+<div><strong>Recherche de locataires</strong><span>Nous annonçons votre bien et organisons les visites.</span></div>
+<div><strong>Encaissement des loyers</strong><span>Nous suivons les paiements et vous reversons les loyers.</span></div>
+<div><strong>Suivi du bien</strong><span>Nous gérons les demandes des locataires et l'entretien courant.</span></div>
+</div>
+<p style="margin-top:22px"><a class="btn" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20suis%20propri%C3%A9taire%20et%20je%20souhaite%20vous%20confier%20la%20gestion%20locative%20de%20mon%20bien.">Confier mon bien</a></p>
+</div></section>
+
+<section id="diaspora" style="padding-top:0"><div class="wrap"><div class="dias">
+<span class="pill">Diaspora</span>
+<h2>Vos travaux au pays, sans vous déplacer</h2>
+<p class="lead">Vous vivez à l’étranger et vous avez une maison, un appartement ou un chantier au Congo ? Focus Service s’en occupe sur place.</p>
+<div class="why">
+<div><strong>Travaux de finition</strong><span>Peinture, carrelage, plomberie, électricité, menuiserie : nous terminons votre construction.</span></div>
+<div><strong>Rénovation</strong><span>Nous rafraîchissons ou transformons votre logement.</span></div>
+<div><strong>Remise en état</strong><span>Avant une location ou une vente, ou après le départ d’un locataire.</span></div>
+<div><strong>Devis et suivi à distance</strong><span>Un devis détaillé, puis des photos et vidéos à chaque étape du chantier.</span></div>
+</div>
+<p style="margin:22px 0 0"><a class="wa" style="font-size:17px;padding:14px 20px" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20vis%20%C3%A0%20l%27%C3%A9tranger%20et%20je%20souhaite%20un%20devis%20pour%20des%20travaux.%0AType%20de%20travaux%20(finition%2C%20r%C3%A9novation%20ou%20remise%20en%20%C3%A9tat)%20%3A%20%0AVille%20et%20quartier%20du%20bien%20%3A%20"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>Demander un devis</a></p>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Pourquoi nous choisir</h2>
+<div class="why">
+<div><strong>Documents vérifiés</strong><span>Titre foncier et situation du bien contrôlés avant la mise en vente.</span></div>
+<div><strong>Visites accompagnées</strong><span>Nous vous accompagnons sur place, sans engagement.</span></div>
+<div><strong>Suivi jusqu'à l'acte</strong><span>Nous restons à vos côtés jusqu'à la signature.</span></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Comment ça se passe</h2>
+<ol>
+<li>Vous nous dites ce que vous cherchez et votre budget.</li>
+<li>Nous vous proposons des biens et organisons les visites.</li>
+<li>Vous choisissez, nous finalisons les démarches avec vous.</li>
+</ol>
+</div></section>
+
+<footer><div class="wrap">
+<h2>Parlons de votre projet</h2>
+<p>Réponse rapide sur WhatsApp, du lundi au samedi.</p>
+<a class="btn" href="https://wa.me/242064150099?text=Bonjour%20Focus%20Service%2C%20je%20cherche%20un%20bien%20immobilier.">Écrire sur WhatsApp</a>
+</div></footer>
+<script>
+(function(){
+var NUM="242064150099";
+var Q={
+acheter:[["Type de bien",["Terrain","Maison","Appartement ou autre"]],["Budget",["Moins de 10 millions FCFA","10 à 30 millions FCFA","30 à 60 millions FCFA","Plus de 60 millions FCFA"]],["Zone souhaitée",["Kintele","Brazzaville centre","Environs de Brazzaville","Autre zone"]],["Délai",["Moins de 3 mois","3 à 6 mois","Plus de 6 mois"]],["Financement",["Fonds propres","Crédit","Je ne sais pas encore"]],["Besoin d'accompagnement",["Vérification du bien avant achat","Démarches administratives jusqu'à l'acte","Les deux","Pas besoin"]]],
+construire:[["Avez-vous un terrain ?",["Oui, avec titre foncier","Oui, sans titre foncier","Non, pas encore"]],["Type de projet",["Maison personnelle","Immeuble locatif","Commerce","Autre"]],["Budget de construction",["Moins de 20 millions FCFA","20 à 50 millions FCFA","50 à 100 millions FCFA","Plus de 100 millions FCFA"]],["Démarrage souhaité",["Moins de 3 mois","3 à 6 mois","Plus de 6 mois"]],["Besoin d'accompagnement",["Vérification du terrain","Démarches administratives","Les deux","Pas besoin"]]],
+vendre:[["Type de bien",["Terrain","Maison","Autre"]],["Zone du bien",["Kintele","Brazzaville centre","Environs de Brazzaville","Autre zone"]],["Titre foncier",["Oui, j'ai le titre","En cours d'obtention","Non"]],["Délai de vente souhaité",["Moins de 3 mois","3 à 6 mois","Plus de 6 mois"]],["Besoin d'accompagnement",["Vérification des documents","Démarches administratives","Les deux","Pas besoin"]]]
+};
+var btns=document.querySelectorAll("#diagnostic .choice button"),dq=document.getElementById("dq"),dr=document.getElementById("dr"),cur=null;
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function build(p){
+cur=p;dr.hidden=true;
+btns.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.p===p?"true":"false")});
+var h="";
+Q[p].forEach(function(q,i){
+h+='<label class="q"><span>'+esc(q[0])+'</span><select data-i="'+i+'"><option value="">Choisir</option>'+q[1].map(function(o){return "<option>"+esc(o)+"</option>"}).join("")+"</select></label>";
+});
+h+='<button type="button" class="btn" id="go" style="border:0;cursor:pointer;font:600 17px \'Source Sans 3\',sans-serif">Voir mon diagnostic</button>';
+dq.innerHTML=h;dq.hidden=false;
+document.getElementById("go").onclick=show;
+}
+function show(){
+var sel=dq.querySelectorAll("select"),ans=[],miss=false;
+sel.forEach(function(e,i){if(!e.value){miss=true}ans.push([Q[cur][i][0],e.value])});
+if(miss){dr.hidden=false;dr.innerHTML='<p style="margin:0">Répondez à toutes les questions pour obtenir votre diagnostic.</p>';return}
+var tips=[];
+if(cur==="acheter"){
+tips.push("Nous recherchons des biens correspondant à votre budget et à votre zone.");
+tips.push("Nous vérifions les documents du bien avant toute visite.");
+if(ans[4][1]==="Crédit"||ans[4][1]==="Je ne sais pas encore")tips.push("Parlons de votre financement avant de fixer les visites.");
+var v=ans[5][1];
+if(v==="Vérification du bien avant achat"||v==="Les deux")tips.push("Avant votre décision, nous contrôlons les documents du bien et sa situation.");
+if(v==="Démarches administratives jusqu'à l'acte"||v==="Les deux")tips.push("Nous vous accompagnons dans les démarches administratives jusqu'à la signature.");
+}else if(cur==="vendre"){
+tips.push("Nous préparons la présentation de votre bien avec photos et prix pour l'afficher sur cette page.");
+if(ans[2][1]==="Non"||ans[2][1]==="En cours d'obtention")tips.push("Avant la mise en vente, faites vérifier la situation foncière de votre bien.");
+var x=ans[4][1];
+if(x==="Vérification des documents"||x==="Les deux")tips.push("Nous contrôlons les documents de votre bien avant de le proposer.");
+if(x==="Démarches administratives"||x==="Les deux")tips.push("Nous vous accompagnons dans les démarches administratives jusqu'à la vente.");
+}else{
+if(ans[0][1]==="Non, pas encore")tips.push("Première étape : trouver un terrain adapté à votre projet. Nous pouvons vous en proposer.");
+if(ans[0][1]==="Oui, sans titre foncier")tips.push("Avant de construire, faites vérifier la situation foncière de votre terrain.");
+if(ans[0][1]==="Oui, avec titre foncier")tips.push("Votre terrain est prêt : nous pouvons passer à l'étude de votre projet.");
+tips.push("Nous vous aidons à cadrer votre budget et votre calendrier de démarrage.");
+var w=ans[4][1];
+if(w==="Vérification du terrain"||w==="Les deux")tips.push("Nous contrôlons les documents du terrain et sa situation avant de lancer le projet.");
+if(w==="Démarches administratives"||w==="Les deux")tips.push("Nous vous accompagnons dans les démarches administratives de votre projet.");
+}
+var lines=ans.map(function(a){return "- "+a[0]+" : "+a[1]});
+var msg="Bonjour Focus Service, voici mon diagnostic ("+({acheter:"achat",construire:"construction",vendre:"vente"}[cur])+") :\n"+lines.join("\n");
+var url="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg);
+dr.hidden=false;
+dr.innerHTML='<h3>Votre diagnostic</h3><ul>'+ans.map(function(a){return "<li>"+esc(a[0])+" : <strong>"+esc(a[1])+"</strong></li>"}).join("")+'</ul><p><strong>Prochaines étapes</strong></p><ul>'+tips.map(function(t){return "<li>"+esc(t)+"</li>"}).join("")+'</ul><a class="btn" href="'+url+'">Envoyer mon diagnostic sur WhatsApp</a>';
+}
+btns.forEach(function(b){b.onclick=function(){build(b.dataset.p)}});
+})();
+</script>
+<script>
+(function(){
+var fb=document.querySelectorAll("#flt button"),cards=document.querySelectorAll("#biens .bien"),vide=document.getElementById("vide");
+var grid=document.getElementById("biens");
+cards.forEach(function(c){if(c.classList.contains("conclu"))grid.appendChild(c)});
+var hasDone=Array.prototype.some.call(cards,function(c){return c.classList.contains("conclu")});
+if(!hasDone){var bd=document.querySelector('#flt [data-f="conclu"]');if(bd)bd.hidden=true}
+function match(c,f){
+var done=c.classList.contains("conclu"),k=(c.dataset.k||"").split(" ");
+if(f==="all")return true;
+if(f==="conclu")return done;
+if(done)return false;
+if(f==="vente"||f==="location")return c.dataset.t===f;
+return k.indexOf(f)>-1;
+}
+fb.forEach(function(b){b.onclick=function(){
+var f=b.dataset.f,n=0;
+fb.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+cards.forEach(function(c){var ok=match(c,f);c.hidden=!ok;if(ok)n++});
+vide.hidden=n>0;
+}});
+var tiles=document.querySelectorAll(".acts a[data-act]");
+tiles.forEach(function(a){a.addEventListener("click",function(){
+var k=a.dataset.act;
+var f=document.querySelector('#flt [data-f="'+k+'"]');if(f)f.click();
+})});
+})();
+</script>
+<script>
+(function(){
+document.querySelectorAll(".gal").forEach(function(g){
+var main=g.querySelector(".main"),ths=g.querySelectorAll(".th");
+function pick(b){main.src=b.querySelector("img").src;main.alt=b.getAttribute("aria-label");ths.forEach(function(x){x.setAttribute("aria-current",x===b?"true":"false")})}
+ths.forEach(function(b){b.addEventListener("click",function(){pick(b)})});
+if(ths.length)pick(ths[0]);
+});
+})();
+</script>
+</body>
+</html>
